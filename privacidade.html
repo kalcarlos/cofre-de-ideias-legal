@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#0E1116;
+  --surface:#161B22;
+  --text:#EDEDED;
+  --muted:#9AA4B2;
+  --gold:#FFD700;
+  --gold-dim:#B08C00;
+  --rule:#2A313C;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#FAF9F6;
+    --surface:#FFFFFF;
+    --text:#1A1D22;
+    --muted:#5B6472;
+    --gold:#B08C00;
+    --gold-dim:#8A6E00;
+    --rule:#E4E1D9;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#FAF9F6;
+  --surface:#FFFFFF;
+  --text:#1A1D22;
+  --muted:#5B6472;
+  --gold:#B08C00;
+  --gold-dim:#8A6E00;
+  --rule:#E4E1D9;
+}
+*{box-sizing:border-box}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Source Serif 4', Georgia, 'Times New Roman', serif;
+  padding-inline:20px;
+  padding-block:56px;
+  line-height:1.65;
+  margin:0;
+}
+.page{max-width:680px;margin:0 auto}
+.eyebrow{
+  font-family:'Inter', -apple-system, sans-serif;
+  font-size:12px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--gold-dim);
+  margin:0 0 10px;
+}
+h1{
+  font-size:clamp(28px,5vw,40px);
+  margin:0 0 6px;
+  text-wrap:balance;
+  font-weight:600;
+}
+.meta{
+  font-family:'Inter', -apple-system, sans-serif;
+  color:var(--muted);
+  font-size:13px;
+  margin:0 0 40px;
+  padding-bottom:28px;
+  border-bottom:1px solid var(--rule);
+}
+h2{
+  font-family:'Inter', -apple-system, sans-serif;
+  font-size:13px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin:40px 0 10px;
+}
+p{margin:0 0 14px;color:var(--text)}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin-bottom:6px}
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin:8px 0 20px;
+  font-family:'Inter', -apple-system, sans-serif;
+  font-size:14px;
+}
+th,td{
+  text-align:left;
+  padding:10px 12px;
+  border-bottom:1px solid var(--rule);
+  vertical-align:top;
+}
+th{color:var(--muted);font-weight:500;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.contact{
+  margin-top:48px;
+  padding:20px 22px;
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-radius:2px;
+  font-family:'Inter', -apple-system, sans-serif;
+  font-size:14px;
+}
+.contact strong{color:var(--gold-dim)}
+</style>
+</head>
+<body>
+<div class="page">
+  <p class="eyebrow">Cofre de Ideias</p>
+  <h1>Política de Privacidade</h1>
+  <p class="meta">Última atualização: 27 de setembro de 2026</p>
+
+  <h2>1. Escopo</h2>
+  <p>Esta política descreve como o aplicativo "Cofre de Ideias Publish" trata dados ao se conectar às APIs de plataformas de vídeo curto (incluindo o TikTok) para publicar conteúdo do canal Cofre de Ideias. O aplicativo é de uso pessoal, operado apenas pelo responsável pelo canal — não há coleta de dados de terceiros ou do público.</p>
+
+  <h2>2. Dados tratados</h2>
+  <table>
+    <tr><th>Dado</th><th>Finalidade</th></tr>
+    <tr><td>Token de acesso OAuth (access token / refresh token)</td><td>Autenticar as chamadas de publicação de vídeo na API da plataforma</td></tr>
+    <tr><td>Identificador da conta conectada</td><td>Garantir que a publicação ocorra na conta correta do canal</td></tr>
+    <tr><td>Arquivo de vídeo, título e legenda</td><td>Conteúdo enviado para publicação, gerado e revisado pelo próprio canal</td></tr>
+  </table>
+
+  <h2>3. Armazenamento</h2>
+  <p>Os tokens de acesso ficam armazenados localmente, em ambiente controlado pelo responsável pelo canal, e não são compartilhados com terceiros nem usados para qualquer finalidade além de autenticar as publicações descritas acima.</p>
+
+  <h2>4. Compartilhamento</h2>
+  <p>Nenhum dado é vendido, alugado ou compartilhado com terceiros. Os únicos destinatários dos dados são as próprias plataformas de vídeo (via suas APIs oficiais), como parte do processo normal de publicação.</p>
+
+  <h2>5. Retenção e exclusão</h2>
+  <p>Os tokens de acesso podem ser revogados a qualquer momento pelo responsável pelo canal diretamente nas configurações da conta na plataforma correspondente, o que encerra imediatamente o acesso do aplicativo.</p>
+
+  <h2>6. Alterações</h2>
+  <p>Esta política pode ser atualizada a qualquer momento. A versão vigente é sempre a publicada nesta página.</p>
+
+  <div class="contact">
+    <strong>Contato</strong><br>
+    Dúvidas sobre esta política podem ser enviadas para o e-mail associado ao canal Cofre de Ideias.
+  </div>
+</div>
+</body>
+</html>
